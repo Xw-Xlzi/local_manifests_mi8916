@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-    <remote name="github-xw-proxy" fetch="https://ghproxy.net/https://github.com/Xw-Xlzi" />
+    <!-- Xw-Xlzi forks via domestic GitHub proxy (gh-proxy.com; fallback: ghproxy.net) -->
+    <remote name="github-xw-proxy" fetch="https://gh-proxy.com/https://github.com/Xw-Xlzi" />
     <remote name="bfsu-lineage" fetch="https://mirrors.bfsu.edu.cn/git/lineageOS/" review="review.lineageos.org" />
-    <remote name="bfsu-aosp" fetch="https://mirrors.bfsu.edu.cn/git/AOSP/" review="android-review.googlesource.com" />
 
-    <!-- Main device tree -->
+    <!-- Main device tree (mi8916 target for Redmi 2 / wt88047, LOS20 port) -->
     <project name="android_device_xiaomi_mi89xx-mainline"
              path="device/xiaomi/mi89xx-mainline"
              remote="github-xw-proxy"
              revision="lineage-20" />
 
-    <!-- Linux 5.15 mainline kernel -->
+    <!-- Linux 5.15 mainline kernel (msm8916-mainline v5.15-msm8916 + LOS20 config) -->
     <project name="linux"
              path="kernel/xiaomi/mi8916-mainline"
              remote="github-xw-proxy"
              revision="lineage-20" />
 
-    <!-- Mainline support repos (user forks, via proxy) -->
+    <!-- Mainline support repos (forks adapted to LOS20) -->
     <project name="android_device_mainline_qcom-common" path="device/mainline/qcom-common" remote="github-xw-proxy" revision="lineage-20" />
     <project name="android_device_mainline_common" path="device/mainline/common" remote="github-xw-proxy" revision="lineage-20" />
     <project name="android_kernel_mainline_configs" path="kernel/mainline/configs" remote="github-xw-proxy" revision="lineage-20" />
@@ -25,7 +25,7 @@
     <project name="android_external_mesa" path="external/mesa" remote="github-xw-proxy" revision="lineage-20" />
     <project name="android_hardware_mainline" path="hardware/mainline" remote="github-xw-proxy" revision="lineage-20" />
 
-    <!-- Official LineageOS lineage-20.0 dependencies via BFSU mirror -->
+    <!-- Official LineageOS deps via BFSU mirror -->
     <project name="LineageOS/android_external_tinyhal"
              path="external/tinyhal"
              remote="bfsu-lineage"
