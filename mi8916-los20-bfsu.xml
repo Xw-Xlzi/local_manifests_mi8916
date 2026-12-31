@@ -2,7 +2,7 @@
 <manifest>
     <!-- Xw-Xlzi forks via domestic GitHub proxy (gh-proxy.com; fallback: ghproxy.net) -->
     <remote name="github-xw-proxy" fetch="https://gh-proxy.com/https://github.com/Xw-Xlzi" />
-    <remote name="bfsu-lineage" fetch="https://mirrors.bfsu.edu.cn/git/lineageOS/" review="review.lineageos.org" />
+    <remote name="bfsu-lineage" fetch="https://mirrors.tuna.tsinghua.edu.cn/git/lineageOS/" review="review.lineageos.org" />
 
     <!-- Main device tree (mi8916 target for Redmi 2 / wt88047, LOS20 port) -->
     <project name="android_device_xiaomi_mi89xx-mainline"
