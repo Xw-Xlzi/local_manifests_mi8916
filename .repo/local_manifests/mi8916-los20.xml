@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+    <remote name="github-xw" fetch="https://github.com/Xw-Xlzi" />
+
+    <!-- Main device tree (forked from LineageOS mi89xx-mainline lineage-22.2, ported to LOS20) -->
+    <project name="Xw-Xlzi/android_device_xiaomi_mi89xx-mainline"
+             path="device/xiaomi/mi89xx-mainline"
+             remote="github-xw"
+             revision="lineage-20" />
+
+    <!-- Linux 5.15 mainline kernel (msm8916-mainline v5.15-msm8916 tag + Android config fragment) -->
+    <project name="Xw-Xlzi/linux"
+             path="kernel/xiaomi/mi8916-mainline"
+             remote="github-xw"
+             revision="lineage-20" />
+
+    <!-- Mainline support repos (forked from LineageOS lineage-22.2, adapted for LOS20) -->
+    <project name="Xw-Xlzi/android_device_mainline_qcom-common"
+             path="device/mainline/qcom-common"
+             remote="github-xw"
+             revision="lineage-20" />
+    <project name="Xw-Xlzi/android_device_mainline_common"
+             path="device/mainline/common"
+             remote="github-xw"
+             revision="lineage-20" />
+    <project name="Xw-Xlzi/android_kernel_mainline_configs"
+             path="kernel/mainline/configs"
+             remote="github-xw"
+             revision="lineage-20" />
+    <project name="Xw-Xlzi/android_external_lk2nd"
+             path="external/lk2nd"
+             remote="github-xw"
+             revision="lineage-20" />
+    <project name="Xw-Xlzi/android_external_linux-firmware-mainline"
+             path="external/linux-firmware-mainline"
+             remote="github-xw"
+             revision="lineage-20" />
+    <project name="Xw-Xlzi/android_external_mesa"
+             path="external/mesa"
+             remote="github-xw"
+             revision="lineage-20" />
+    <project name="Xw-Xlzi/android_hardware_mainline"
+             path="hardware/mainline"
+             remote="github-xw"
+             revision="lineage-20" />
+
+    <!-- Official LineageOS lineage-20.0 dependencies -->
+    <project name="LineageOS/android_external_tinyhal"
+             path="external/tinyhal"
+             remote="github"
+             revision="lineage-20.0" />
+    <project name="LineageOS/android_hardware_sony_timekeep"
+             path="hardware/sony/timekeep"
+             remote="github"
+             revision="lineage-20" />
+</manifest>
